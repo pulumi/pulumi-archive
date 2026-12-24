@@ -69,11 +69,11 @@ class FileSourceArgs:
 
 
 class GetFileSourceArgsDict(TypedDict):
-    content: _builtins.str
+    content: pulumi.Input[_builtins.str]
     """
     Add this content to the archive with `filename` as the filename.
     """
-    filename: _builtins.str
+    filename: pulumi.Input[_builtins.str]
     """
     Set this as the filename when declaring a `source`.
     """
@@ -81,37 +81,37 @@ class GetFileSourceArgsDict(TypedDict):
 @pulumi.input_type
 class GetFileSourceArgs:
     def __init__(__self__, *,
-                 content: _builtins.str,
-                 filename: _builtins.str):
+                 content: pulumi.Input[_builtins.str],
+                 filename: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str content: Add this content to the archive with `filename` as the filename.
-        :param _builtins.str filename: Set this as the filename when declaring a `source`.
+        :param pulumi.Input[_builtins.str] content: Add this content to the archive with `filename` as the filename.
+        :param pulumi.Input[_builtins.str] filename: Set this as the filename when declaring a `source`.
         """
         pulumi.set(__self__, "content", content)
         pulumi.set(__self__, "filename", filename)
 
     @_builtins.property
     @pulumi.getter
-    def content(self) -> _builtins.str:
+    def content(self) -> pulumi.Input[_builtins.str]:
         """
         Add this content to the archive with `filename` as the filename.
         """
         return pulumi.get(self, "content")
 
     @content.setter
-    def content(self, value: _builtins.str):
+    def content(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "content", value)
 
     @_builtins.property
     @pulumi.getter
-    def filename(self) -> _builtins.str:
+    def filename(self) -> pulumi.Input[_builtins.str]:
         """
         Set this as the filename when declaring a `source`.
         """
         return pulumi.get(self, "filename")
 
     @filename.setter
-    def filename(self, value: _builtins.str):
+    def filename(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "filename", value)
 
 
